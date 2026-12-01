@@ -49,7 +49,7 @@
     "release:patch": "bunx --bun @stacksjs/bumpx patch --recursive --yes && bun publish",
     "release:minor": "bunx --bun @stacksjs/bumpx minor --recursive --yes && bun publish",
     "release:major": "bunx --bun @stacksjs/bumpx major --recursive --yes && bun publish",
-    "postinstall": "bunx bun-git-hooks",
+    "hooks:install": "bun-git-hooks",
     "test": "bun test",
     "test:watch": "bun test --watch",
     "test:coverage": "bun test --coverage",
