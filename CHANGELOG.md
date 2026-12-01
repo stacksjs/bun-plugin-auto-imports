@@ -1,5 +1,20 @@
 # Changelog
 
+[Compare changes](https://github.com/stacksjs/bun-plugin-auto-imports/compare/v0.4.5...v0.4.6)
+
+## 🐛 Bug Fixes
+
+- make contributor Git hooks opt-in ([8f25fad](https://github.com/stacksjs/bun-plugin-auto-imports/commit/8f25fad)) _(by Chris Breuer)_ ([stacksjs/stacks#3383](https://github.com/stacksjs/stacks/issues/3383))
+
+## 💚 Continuous Integration
+
+- name the Pantry publish token PANTRY_TOKEN ([2e5ff58](https://github.com/stacksjs/bun-plugin-auto-imports/commit/2e5ff58)) _(by Chris)_
+
+## Contributors
+
+- _Chris_
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/bun-plugin-auto-imports/compare/v0.4.4...v0.4.5)
 
 ## 🐛 Bug Fixes
